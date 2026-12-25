@@ -10,7 +10,9 @@ A third-person story game about a night courier who gets mistaken for the most f
 ![Python](https://img.shields.io/badge/Python-editor%20scripting-3776AB?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/status-Episode%201%20prototype-E8B268)
 
-![Old Quay at night](docs/screenshots/01-old-quay.jpg)
+[![Nightjar gameplay: click to watch the video](docs/video/preview.webp)](docs/video/nightjar-episode-1.mp4)
+
+**[▶ Watch the gameplay video](docs/video/nightjar-episode-1.mp4)** (2 minutes, with sound)
 
 </div>
 
@@ -25,6 +27,8 @@ The full story covers six episodes and three endings. It is in [docs/STORY.md](d
 ## Episode 1: The Drop
 
 A short playable prototype, from the cold open to the first cliffhanger.
+
+![Old Quay at night](docs/screenshots/01-old-quay.jpg)
 
 | | |
 |:-:|:-:|

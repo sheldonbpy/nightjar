@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+Content/
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/

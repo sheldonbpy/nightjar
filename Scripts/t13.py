@@ -1,0 +1,5 @@
+exec(open('C:/Users/LEGION/Documents/Unreal Projects/Nightjar/Saved/Merrow/t5lib.py').read(),globals())
+def off(s): brain(s).set_editor_property('Off',True); sset(s,DS=3)
+def sh(n): return lambda s:s.shot(n)
+def yaw(y,p=-8): return turn(y,p)
+Run([(1,skip),(1.2,off),(1.4,tp(4120,460,0,114)),(3.4,go(0,1)),(5.4,sh('v1')),(7.5,yaw(-40)),(8.2,sh('v2')),(10,yaw(20)),(11,sh('v3')),(12.5,yaw(80)),(13.5,sh('v4')),(14.5,yaw(180)),(16,sh('v5')),(17.5,yaw(-90)),(19,sh('v6')),(20.5,yaw(0)),(22,sh('v7')),(24,yaw(-20)),(25.5,sh('v8')),(27,stopm),(27.5,yaw(-60)),(28.5,sh('v9'))]+[(3+i*.5,cl) for i in range(52)],'t13',31)

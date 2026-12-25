@@ -1,0 +1,5 @@
+exec(open('C:/Users/LEGION/Documents/Unreal Projects/Nightjar/Saved/Merrow/t5lib.py').read(),globals())
+def sh(n): return lambda s:s.shot(n)
+exec(open('C:/Users/LEGION/Documents/Unreal Projects/Nightjar/Saved/Merrow/tl.py').read(),globals())
+unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).load_level('/Game/Merrow/Maps/L_OldQuay')
+Run([(2.6,sh('w1')),(IS['00']+1.5,sh('w2')),(IS['01']+1.2,sh('w3')),(IS['02']+.9,sh('w4')),(IS['03']+2.0,sh('w5')),(IS['04']+1.2,sh('w6')),(IS['05']+1.3,sh('w7')),(IEND+2.5,sh('w8')),(IEND+3,go(0,1)),(IEND+4.5,stopm),(IEND+6,sh('w9'))]+[(2+i,cl) for i in range(39)],'t12',41)

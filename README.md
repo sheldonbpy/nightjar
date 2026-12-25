@@ -12,7 +12,7 @@ A third-person story game about a night courier who gets mistaken for the most f
 
 [![Nightjar gameplay: click to watch the video](docs/video/preview.webp)](docs/video/nightjar-episode-1.mp4)
 
-**[▶ Watch the gameplay video](docs/video/nightjar-episode-1.mp4)** (2 minutes, with sound)
+**[▶ Watch the gameplay video](docs/video/nightjar-episode-1.mp4)** (2 minutes, with sound) or [download it in HD](docs/video/nightjar-episode-1-hd.mp4?raw=true)
 
 </div>
 

@@ -10,9 +10,11 @@ A third-person story game about a night courier who gets mistaken for the most f
 ![Python](https://img.shields.io/badge/Python-editor%20scripting-3776AB?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/status-Episode%201%20prototype-E8B268)
 
-[![Nightjar gameplay: click to watch the video](docs/video/preview.webp)](docs/video/nightjar-episode-1.mp4)
+[![Nightjar gameplay: click to watch the video](docs/video/preview.webp)](https://github.com/user-attachments/assets/dc8bce93-8b0a-4742-b9fe-88157b820026)
 
-**[▶ Watch the gameplay video](docs/video/nightjar-episode-1.mp4)** (2 minutes, with sound) or [download it in HD](docs/video/nightjar-episode-1-hd.mp4?raw=true)
+**Watch Episode 1 with sound** (2 minutes), or [download it in HD](docs/video/nightjar-episode-1-hd.mp4?raw=true)
+
+https://github.com/user-attachments/assets/dc8bce93-8b0a-4742-b9fe-88157b820026
 
 </div>
 
